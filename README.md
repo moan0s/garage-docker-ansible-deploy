@@ -1,5 +1,7 @@
 # Garage Docker Ansible Deploy
 
+**Project is not maintained anymore, please a) contact moanos to take over maintanace or b) fork if you want to continue using it**
+
 ![Garage Logo](docs/assets/garage-logo.svg)
 
 ![Lint badge](https://woodpecker.hyteck.de/api/badges/moan0s/garage-docker-ansible-deploy/status.svg)
